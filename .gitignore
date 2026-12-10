@@ -1,0 +1,58 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===== Виртуальные окружения =====
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ===== Django =====
+*.log
+db.sqlite3
+db.sqlite3-journal
+/media/
+/staticfiles/
+/static/
+local_settings.py
+
+# ===== Переменные окружения =====
+.env
+.env.local
+.env.*.local
+*.env
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Тесты =====
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Другое =====
+*.bak
+*.tmp
+logs/
