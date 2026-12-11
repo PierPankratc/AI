@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 API_KEY = getenv('API_KEY')
-MODEL = getenv('MODEl')
+MODEL = getenv('MODEL')
 BASE_URL = getenv('BASE_URL')
 
 client = OpenAI(
